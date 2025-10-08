@@ -29,6 +29,7 @@ for i in range(len(inplay)):
     if (i + 1) % 7 == 0:
         print()
 
+# Wait for user to press [EXE]
 input("\nPress [EXE] when ready...")
 
 # ---- MAIN TRICK LOOP ----
@@ -68,3 +69,4 @@ for loopcount in range(loops):
 print("\nI know your card...")
 print("Your card is:", inplay[userscard])
 print("\n✨ Magic Trick Complete!")
+input("Press [EXE] to finish.")
